@@ -1,3 +1,13 @@
 <resources>
-    <string name="app_name">mobdev</string>
+    <string name="app_name">ContactsApp</string>
+    <string name="no_contacts_permission">Нет разрешения на чтение контактов</string>
+    <string name="request_permission">Запросить разрешение</string>
+    <string name="contacts_list">Список контактов</string>
+    <string name="no_name">Без имени</string>
+    <string name="name_label">Имя</string>
+    <string name="phone_label">Телефон</string>
+    <string name="email_label">Email</string>
+    <string name="no_phone">Нет телефона</string>
+    <string name="no_email">недоступен</string>
+    <string name="close">Закрыть</string>
 </resources>

@@ -1,4 +1,4 @@
-package io.github.mobdev
+package ru.teneramite.contactsapp
 
 import org.junit.Test
 
