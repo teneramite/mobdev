@@ -1,4 +1,4 @@
-package io.github.mobdev
+package ru.sonchick.calculator
 
 import org.junit.Test
 
